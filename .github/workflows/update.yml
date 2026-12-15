@@ -1,0 +1,45 @@
+name: Update calendar
+on:
+  schedule:
+    - cron: "17 11,21 * * *"   # 5:17 AM and 3:17 PM Central (standard time)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [config.json, build.py, .github/workflows/update.yml]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: update-calendar
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - id: build
+        run: python build.py
+      - name: Save schedule changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache
+          git diff --cached --quiet || { git commit -m "Schedule changes"; git pull --rebase; git push; }
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Report feeds that failed
+        if: steps.build.outputs.failed != ''
+        env:
+          FAILED: ${{ steps.build.outputs.failed }}
+        run: |
+          echo "::error::Calendar published, but these feeds failed: $FAILED"
+          exit 1
