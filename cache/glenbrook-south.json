@@ -1,0 +1,240 @@
+[
+ {
+  "uid": "h202611090904217952ea23560a8224b",
+  "summary": "Boys Basketball: Notre Dame College Prep vs Fasman Yeshiva (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-23T17:15"
+ },
+ {
+  "uid": "h202605260530171742b57a8b3cc624a",
+  "summary": "Boys Basketball: Conant vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-23T19:00"
+ },
+ {
+  "uid": "h202611020810355478f2d0791376242",
+  "summary": "Boys Basketball: Fasman Yeshiva vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T17:15"
+ },
+ {
+  "uid": "h20261016042939592f124e57e181d44",
+  "summary": "Boys Basketball: Prospect vs Von Steuben (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T19:00"
+ },
+ {
+  "uid": "h20261102081216796d6bb0b637e594d",
+  "summary": "Boys Basketball: Prospect vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-25T12:00"
+ },
+ {
+  "uid": "h2026110909091162491b4fcce38a641",
+  "summary": "Boys Basketball: Von Steuben vs Fasman Yeshiva (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-25T13:30"
+ },
+ {
+  "uid": "h20261016043104327a93cdeef2fc14e",
+  "summary": "Boys Basketball: Fasman Yeshiva vs Prospect (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T11:15"
+ },
+ {
+  "uid": "h20261116063212010c6143f9db3de48",
+  "summary": "Boys Basketball: Von Steuben vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T13:00"
+ },
+ {
+  "uid": "h20260521025138102c661813ec97a41",
+  "summary": "Boys Basketball: Lake Forest Academy vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-02T18:00"
+ },
+ {
+  "uid": "h2026051401503450752d98490f4e240",
+  "summary": "Boys Basketball: Maine South vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T19:00"
+ },
+ {
+  "uid": "h202606160241405284223ea76930f47",
+  "summary": "Boys Basketball: Glenbrook South vs Vernon Hills (Varsity)",
+  "location": "Vernon Hills High School West Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-05T13:30"
+ },
+ {
+  "uid": "h20260521032352494f4412c8617674f",
+  "summary": "Boys Basketball: Carl Schurz vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-08T18:30"
+ },
+ {
+  "uid": "h20260522060522006389891cb60df4b",
+  "summary": "Boys Basketball: Glenbrook South vs Glenbrook North (Varsity)",
+  "location": "Glenbrook North High School Gym: Main - Room D165",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T19:00"
+ },
+ {
+  "uid": "h202608270535038482b96ddd0145f4a",
+  "summary": "Boys Basketball: TBD vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-12T13:00"
+ },
+ {
+  "uid": "h2026052102204695818b0f6be893348",
+  "summary": "Boys Basketball: Glenbrook South vs Lake Forest (Varsity)",
+  "location": "Lake Forest High School Competition Gym - East",
+  "status": "CONFIRMED",
+  "start": "2026-12-19T13:15"
+ },
+ {
+  "uid": "h20260521022759552f0633d048f4848",
+  "summary": "Boys Basketball: Chicago Bulls College Prep vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-22T12:30"
+ },
+ {
+  "uid": "h20260521015448748d2ae0bf5d35843",
+  "summary": "Boys Basketball: Glenbrook South vs TBD (Varsity) (Time TBA)",
+  "location": "York Community High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-26"
+ },
+ {
+  "uid": "h20260521015537507b8f47fff739b42",
+  "summary": "Boys Basketball: Glenbrook South vs TBD (Varsity) (Time TBA)",
+  "location": "York Community High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-28"
+ },
+ {
+  "uid": "h2026052101563930880cac057f34946",
+  "summary": "Boys Basketball: Glenbrook South vs TBD (Varsity) (Time TBA)",
+  "location": "York Community High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-29"
+ },
+ {
+  "uid": "h20260521015735676de539f72238a4f",
+  "summary": "Boys Basketball: Glenbrook South vs TBD (Varsity) (Time TBA)",
+  "location": "York Community High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-30"
+ },
+ {
+  "uid": "h20260521015920827d9203a0538fa4c",
+  "summary": "Boys Basketball:  vs Glenbrook South (Varsity) (Time TBA)",
+  "location": "York Community High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-31"
+ },
+ {
+  "uid": "h20260521020440655f55c329b8f584d",
+  "summary": "Boys Basketball: Niles West vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T18:30"
+ },
+ {
+  "uid": "h20260519063511904e14dde5175d246",
+  "summary": "Boys Basketball: Evanston Township vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2027-01-08T19:00"
+ },
+ {
+  "uid": "h202605210247570529ed001dfbc274e",
+  "summary": "Boys Basketball: Prosser vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome)",
+  "status": "CONFIRMED",
+  "start": "2027-01-11T18:30"
+ },
+ {
+  "uid": "h2026101504575008437292916ffc24e",
+  "summary": "Boys Basketball: New Trier vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2027-01-12T18:30"
+ },
+ {
+  "uid": "h202605260547489415fd297d8f76c47",
+  "summary": "Boys Basketball: Glenbrook South vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T19:00"
+ },
+ {
+  "uid": "h20261001045437445ec9417ab47bd44",
+  "summary": "Boys Basketball:  (Varsity) (Time TBA)",
+  "location": "Lakes Community High School Gyms Main Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-16"
+ },
+ {
+  "uid": "h20261001052728474e9699dc2a18244",
+  "summary": "Boys Basketball:  (Varsity) (Time TBA)",
+  "location": "Lakes Community High School Gyms Main Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-18"
+ },
+ {
+  "uid": "h20260521030812025472076bbc32347",
+  "summary": "Boys Basketball: Glenbrook North vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome)",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T19:00"
+ },
+ {
+  "uid": "h20260924064119061f1568f16cfea4e",
+  "summary": "Boys Basketball: Glenbrook South Hoops vs. Hate Basketball Showcase (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2027-01-23T11:00"
+ },
+ {
+  "uid": "h2026041701542107288227efa44ec4a",
+  "summary": "Boys Basketball: Glenbrook South vs New Trier (Varsity)",
+  "location": "New Trier Winnetka Campus Main Gym (E243)",
+  "status": "CONFIRMED",
+  "start": "2027-01-29T18:30"
+ },
+ {
+  "uid": "h20261105032016674c1811b4b50cc4c",
+  "summary": "Boys Basketball: Glenbrook South vs Niles West (Varsity)",
+  "location": "Niles West High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T18:30"
+ },
+ {
+  "uid": "h20260521035013017255cf484e4144b",
+  "summary": "Boys Basketball: Jones College Prep vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome)",
+  "status": "CONFIRMED",
+  "start": "2027-02-10T18:30"
+ },
+ {
+  "uid": "h202605210339432156c09160279e842",
+  "summary": "Boys Basketball: Glenbrook South vs Evanston Township (Varsity)",
+  "location": "Evanston Township High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-12T18:30"
+ }
+]

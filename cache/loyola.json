@@ -1,0 +1,219 @@
+[
+ {
+  "uid": "h2025041007001702567646345c50d4d",
+  "summary": "Boys Basketball: Loyola Academy vs Saint Patrick (Varsity)",
+  "location": "Saint Patrick High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-02-03T19:00"
+ },
+ {
+  "uid": "h20260911022818284a33d139a75f04b",
+  "summary": "Boys Basketball: Lake Forest vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-23T17:00"
+ },
+ {
+  "uid": "h202609110209140979dd86e4c10d441",
+  "summary": "Boys Basketball: Chicago Bulls College Prep vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T17:00"
+ },
+ {
+  "uid": "h202604210140209910fa34c1c619e4d",
+  "summary": "Boys Basketball: New Trier vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-25T16:30"
+ },
+ {
+  "uid": "h202604210142278651598e19394d14e",
+  "summary": "Boys Basketball: Mount Carmel Chicago vs New Trier (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-28T11:30"
+ },
+ {
+  "uid": "h2026091102091896202a3666ff0fc4f",
+  "summary": "Boys Basketball: Loyola Academy vs Notre Dame College Prep (Varsity)",
+  "location": "Notre Dame College Prep Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-03T18:30"
+ },
+ {
+  "uid": "h2026091102091953247638b5174f64b",
+  "summary": "Boys Basketball: Taft vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-05T14:30"
+ },
+ {
+  "uid": "h20260911020923173bd5d4553048e4c",
+  "summary": "Boys Basketball: Leo Catholic vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-08T18:30"
+ },
+ {
+  "uid": "h20260911020918513da0b1b48df8d40",
+  "summary": "Boys Basketball: Loyola Academy vs St. Rita of Cascia (Varsity)",
+  "location": "St. Rita of Cascia High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T19:00"
+ },
+ {
+  "uid": "h20260911020914268e3d25ebba0e843",
+  "summary": "Boys Basketball: Loyola Academy vs Oswego (Varsity) (Time TBA)",
+  "location": "Mount Carmel High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-13"
+ },
+ {
+  "uid": "h202609110209140631f63ab01afd340",
+  "summary": "Boys Basketball: Christ the King vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-18T18:00"
+ },
+ {
+  "uid": "h202609110209196427a6ec4bb007742",
+  "summary": "Boys Basketball: Carmel Catholic vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-20T15:30"
+ },
+ {
+  "uid": "h202609110209226794bcd0f8991bf47",
+  "summary": "Boys Basketball: Loyola Academy vs Niles West (Varsity)",
+  "location": "Niles West High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-23T12:30"
+ },
+ {
+  "uid": "h202609151246134402f937c134de44a",
+  "summary": "Boys Basketball: Bishop Verot Tournament (Varsity) (Time TBA)",
+  "location": "Bishop Verot Catholic",
+  "status": "CONFIRMED",
+  "start": "2026-12-27"
+ },
+ {
+  "uid": "h20261001035022886f125540a783245",
+  "summary": "Boys Basketball: Bishop Verot Tournament (Varsity) (Time TBA)",
+  "location": "Bishop Verot Catholic",
+  "status": "CONFIRMED",
+  "start": "2026-12-28"
+ },
+ {
+  "uid": "h20261001035114723a988cdf552b647",
+  "summary": "Boys Basketball: Bishop Verot Tournament (Varsity) (Time TBA)",
+  "location": "Bishop Verot Catholic",
+  "status": "CONFIRMED",
+  "start": "2026-12-29"
+ },
+ {
+  "uid": "h202610010352016214707542ce7ce45",
+  "summary": "Boys Basketball: Bishop Verot Tournament (Varsity) (Time TBA)",
+  "location": "Bishop Verot Catholic",
+  "status": "CONFIRMED",
+  "start": "2026-12-30"
+ },
+ {
+  "uid": "h20260911020922683aec6255cc6ae47",
+  "summary": "Boys Basketball: Lincoln Park vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T18:30"
+ },
+ {
+  "uid": "h20260911020925011f2fdf699aab541",
+  "summary": "Boys Basketball: Loyola Academy vs Fenwick (Varsity)",
+  "location": "Fenwick High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-08T19:00"
+ },
+ {
+  "uid": "h20260911020917532b0414eb4d0fe47",
+  "summary": "Boys Basketball: Marist vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T18:30"
+ },
+ {
+  "uid": "h20260911020914251720d25e34e7146",
+  "summary": "Boys Basketball: Marian Central Catholic vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-16T13:00"
+ },
+ {
+  "uid": "h202609110209227158d8d0aac4b8641",
+  "summary": "Boys Basketball: Maine East vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-19T18:30"
+ },
+ {
+  "uid": "h202609110209187300b3e61a510954b",
+  "summary": "Boys Basketball: Loyola Academy vs DePaul College Prep (Varsity)",
+  "location": "DePaul College Prep",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T18:30"
+ },
+ {
+  "uid": "h20260911020925017edbe767386aa4d",
+  "summary": "Boys Basketball: Benet Academy vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-26T18:30"
+ },
+ {
+  "uid": "h202608190329352929a88e863839b4b",
+  "summary": "Boys Basketball: Richwoods vs Loyola Academy (Varsity)",
+  "location": "New Trier Winnetka Campus Main Gym (E243)",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T13:30"
+ },
+ {
+  "uid": "h202609110209251476e2d988ea9ab40",
+  "summary": "Boys Basketball: Loyola Academy vs Mount Carmel Chicago (Varsity)",
+  "location": "Mount Carmel High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-02T19:00"
+ },
+ {
+  "uid": "h20260915124009255f59eb2c549fe45",
+  "summary": "Boys Basketball: Saint Ignatius vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-06T15:00"
+ },
+ {
+  "uid": "h202609110209247762769dc36d9a842",
+  "summary": "Boys Basketball: Brother Rice vs Loyola Academy (Varsity)",
+  "location": "Brother Rice High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-09T19:00"
+ },
+ {
+  "uid": "h202609110209271248340ee149f9e48",
+  "summary": "Boys Basketball: Saint Patrick vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-12T18:30"
+ },
+ {
+  "uid": "h20260911020918399642aa346f20b4e",
+  "summary": "Boys Basketball: Loyola Academy vs St. Laurence (Varsity)",
+  "location": "St Laurence High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T19:00"
+ },
+ {
+  "uid": "h2026091102091422208eb8ffdd3b64d",
+  "summary": "Boys Basketball: Lake View vs Loyola Academy (Varsity)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-17T17:00"
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "uid": "h202510060707534492f0903538a5e47",
+  "summary": "Boys Basketball: Niles North vs New Berlin West (Varsity)",
+  "location": "The Prairie School",
+  "status": "CONFIRMED",
+  "start": "2026-01-31T12:45"
+ },
+ {
+  "uid": "h202606101229375712098443fffb649",
+  "summary": "Boys Basketball: Deerfield vs Niles North (Freshman A)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T16:30"
+ },
+ {
+  "uid": "h202606101229495572db302d2d0a44f",
+  "summary": "Boys Basketball: Deerfield vs Niles North (Level 3)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T17:30"
+ },
+ {
+  "uid": "h20260610122944059bb5a140924e44f",
+  "summary": "Boys Basketball: Deerfield vs Niles North (Freshman B)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T18:00"
+ },
+ {
+  "uid": "h20260610122923427677ecb0084f247",
+  "summary": "Boys Basketball: Deerfield vs Niles North (Varsity)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T19:00"
+ },
+ {
+  "uid": "h2026061602562640510067744c9c04a",
+  "summary": "Boys Basketball: Niles North vs Vernon Hills (Sophomore)",
+  "location": "Vernon Hills High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-18T17:00"
+ },
+ {
+  "uid": "h20260616025635655d57dc20d51274d",
+  "summary": "Boys Basketball: Niles North vs Vernon Hills (Freshman A)",
+  "location": "Vernon Hills High School West Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-18T17:00"
+ },
+ {
+  "uid": "h202606160256460349f67a6aa78e445",
+  "summary": "Boys Basketball: Niles North vs Vernon Hills (Freshman B)",
+  "location": "Vernon Hills High School West Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-18T18:15"
+ },
+ {
+  "uid": "h20260616023750395afab2d280e2549",
+  "summary": "Boys Basketball: Niles North vs Vernon Hills (Varsity)",
+  "location": "Vernon Hills High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-18T18:30"
+ },
+ {
+  "uid": "h20261212124606122ee59cb1a289641",
+  "summary": "Boys Basketball: Niles North vs Glenbrook South (Sophomore)",
+  "location": "Loyola Academy",
+  "status": "CONFIRMED",
+  "start": "2026-12-19T08:30"
+ },
+ {
+  "uid": "h20260911020914147f09d8705ac164e",
+  "summary": "Boys Basketball: Loyola Academy vs Niles North (Freshman A)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-22T09:00"
+ },
+ {
+  "uid": "h2026091103053481880ee6f5f0cb44d",
+  "summary": "Boys Basketball: Loyola Academy vs Niles North (Freshman B)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-22T10:15"
+ },
+ {
+  "uid": "h20261207082447438dad720a2f9724d",
+  "summary": "Boys Basketball: Schaumburg vs Niles North (Varsity)",
+  "location": "Hinsdale Central High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-22T15:00"
+ },
+ {
+  "uid": "h202609210401033806fbe07f9f3484e",
+  "summary": "Boys Basketball: Highland Park vs Niles North (Freshman A)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T17:00"
+ },
+ {
+  "uid": "h202609210401077987c8762016f184f",
+  "summary": "Boys Basketball: Highland Park vs Niles North (Sophomore)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T17:00"
+ },
+ {
+  "uid": "h202609210401119746d0da26dfff549",
+  "summary": "Boys Basketball: Highland Park vs Niles North (Freshman B)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T18:15"
+ },
+ {
+  "uid": "h20260921040116900c2e96392417d4b",
+  "summary": "Boys Basketball: Highland Park vs Niles North (Varsity)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T18:30"
+ },
+ {
+  "uid": "h20261109091712644e2297bbc81f847",
+  "summary": "Boys Basketball: Niles North vs Glenbrook South (Junior Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T10:00"
+ },
+ {
+  "uid": "h20261109091730925102d2d2878d041",
+  "summary": "Boys Basketball: Niles North vs Glenbrook South (Freshman A)",
+  "location": "Glenbrook South High School West Gym - Room 1523",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T10:00"
+ },
+ {
+  "uid": "h20261109091742259868dc34c766c43",
+  "summary": "Boys Basketball: Niles North vs Glenbrook South (Freshman B)",
+  "location": "Glenbrook South High School West Gym - Room 1523",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T11:15"
+ },
+ {
+  "uid": "h20260610010215216335e7aa7529047",
+  "summary": "Boys Basketball: Niles North vs Deerfield (Freshman A)",
+  "location": "Deerfield High School DHS Exhibition Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T16:30"
+ },
+ {
+  "uid": "h202606100102070469301a1a972c44c",
+  "summary": "Boys Basketball: Niles North vs Deerfield (Sophomore)",
+  "location": "Deerfield High School Warrior Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T17:30"
+ },
+ {
+  "uid": "h20260610010330675c7cbe117c51d41",
+  "summary": "Boys Basketball: Niles North vs Deerfield (Freshman A)",
+  "location": "Deerfield High School DHS Exhibition Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T18:00"
+ },
+ {
+  "uid": "h20260610010136332930352ec9c214b",
+  "summary": "Boys Basketball: Niles North vs Deerfield (Varsity)",
+  "location": "Deerfield High School Warrior Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T19:00"
+ },
+ {
+  "uid": "h20260617122003210a40aefb5868a47",
+  "summary": "Boys Basketball: Vernon Hills vs Niles North (Freshman A)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-29T16:30"
+ },
+ {
+  "uid": "h2026061712195622101aeb90eb4fd45",
+  "summary": "Boys Basketball: Vernon Hills vs Niles North (Sophomore)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-29T17:30"
+ },
+ {
+  "uid": "h202606171220095992329e23a7f9148",
+  "summary": "Boys Basketball: Vernon Hills vs Niles North (Freshman B)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-29T18:00"
+ },
+ {
+  "uid": "h20260617121920477294a50513c5f42",
+  "summary": "Boys Basketball: Vernon Hills vs Niles North (Varsity)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-29T19:00"
+ },
+ {
+  "uid": "h20260818025636200126205d5f15d43",
+  "summary": "Boys Basketball: Wisconsin/Illinois Boys Basketball Border Battle (Varsity)",
+  "location": "The Prairie School Johnson Athletic Center",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T11:00"
+ },
+ {
+  "uid": "h20260904051452933c5fb6e6e259140",
+  "summary": "Boys Basketball: Niles North vs West De Pere (Varsity)",
+  "location": "The Prairie School Johnson Athletic Center",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T18:30"
+ },
+ {
+  "uid": "h202609040411477417601f61027bb4d",
+  "summary": "Boys Basketball: Niles North vs Highland Park (Sophomore)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T17:30"
+ },
+ {
+  "uid": "h2026090404115015407c56042047d46",
+  "summary": "Boys Basketball: Niles North vs Highland Park (Freshman A)",
+  "location": "Highland Park High School HP Exhibition Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T17:30"
+ },
+ {
+  "uid": "h20260904041153469ea9875057f904f",
+  "summary": "Boys Basketball: Niles North vs Highland Park (Freshman B)",
+  "location": "Highland Park High School HP Exhibition Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T18:30"
+ },
+ {
+  "uid": "h202609040411565141592b65335b745",
+  "summary": "Boys Basketball: Niles North vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T19:00"
+ },
+ {
+  "uid": "h2026042302471673034d16569b9404d",
+  "summary": "Boys Basketball: Fremd vs Niles North (Sophomore)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-08T17:30"
+ },
+ {
+  "uid": "h202604230829219744fc35d8b3a3841",
+  "summary": "Boys Basketball: Fremd vs Niles North (Freshman A)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-08T17:30"
+ },
+ {
+  "uid": "h202604230247046200fdeca3dc5a141",
+  "summary": "Boys Basketball: Fremd vs Niles North (Freshman A)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-08T18:15"
+ },
+ {
+  "uid": "h202604230246428244726a59524cb4b",
+  "summary": "Boys Basketball: Fremd vs Niles North (Varsity)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-08T19:00"
+ },
+ {
+  "uid": "h2026041702403287156fc034c707248",
+  "summary": "Boys Basketball: Niles North vs New Trier (Level 4)",
+  "location": "New Trier Winnetka Campus Trevian Gym (E241)",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T17:00"
+ },
+ {
+  "uid": "h20260708101323563748edce9ac6041",
+  "summary": "Boys Basketball: Niles North vs New Trier (Sophomore)",
+  "location": "New Trier Winnetka Campus Main Gym (E243)",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T17:00"
+ },
+ {
+  "uid": "h20260417023558795a79fc4a67e7147",
+  "summary": "Boys Basketball: Niles North vs New Trier (Varsity)",
+  "location": "New Trier Winnetka Campus Main Gym (E243)",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T18:30"
+ },
+ {
+  "uid": "h20260708101435657719f730d88b241",
+  "summary": "Boys Basketball: Niles North vs New Trier (Freshman B)",
+  "location": "New Trier Winnetka Campus Trevian Gym (E241)",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T18:30"
+ },
+ {
+  "uid": "h20261001021336370db45047b882641",
+  "summary": "Boys Basketball: Boys Freshman A & Freshman B Tournament (Freshman A) (Time TBA)",
+  "location": "Loyola Academy West Gym - Court 1",
+  "status": "CONFIRMED",
+  "start": "2027-02-18"
+ },
+ {
+  "uid": "h202610010214113176f798b5d01d44c",
+  "summary": "Boys Basketball: Boys Freshman A & Freshman B Tournament (Freshman B) (Time TBA)",
+  "location": "Loyola Academy West Gym - Court 1",
+  "status": "CONFIRMED",
+  "start": "2027-02-18"
+ },
+ {
+  "uid": "h20261001022653600266ff37c8e2244",
+  "summary": "Boys Basketball:  (Freshman A) (Time TBA)",
+  "location": "Loyola Academy West Gym - Court 1",
+  "status": "CONFIRMED",
+  "start": "2027-02-19"
+ },
+ {
+  "uid": "h2026100102304697242cf57ab55414f",
+  "summary": "Boys Basketball:  (Freshman B) (Time TBA)",
+  "location": "Loyola Academy West Gym - Court 1",
+  "status": "CONFIRMED",
+  "start": "2027-02-19"
+ },
+ {
+  "uid": "h20261001023428049519824b867d246",
+  "summary": "Boys Basketball:  (Freshman A) (Time TBA)",
+  "location": "Loyola Academy West Gym - Court 1",
+  "status": "CONFIRMED",
+  "start": "2027-02-20"
+ },
+ {
+  "uid": "h20261001023631973a24187432cce44",
+  "summary": "Boys Basketball:  (Freshman B) (Time TBA)",
+  "location": "Loyola Academy West Gym - Court 1",
+  "status": "CONFIRMED",
+  "start": "2027-02-20"
+ }
+]

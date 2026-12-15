@@ -1,0 +1,219 @@
+[
+ {
+  "uid": "h202609210405299442a6121f6a2a843",
+  "summary": "Boys Basketball: Ridgewood Tournament (Varsity)",
+  "location": "Ridgewood High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-23T17:30"
+ },
+ {
+  "uid": "h20260921040606746100557417b0043",
+  "summary": "Boys Basketball: Ridgewood Tournament (Varsity)",
+  "location": "Ridgewood High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T17:30"
+ },
+ {
+  "uid": "h20260921040743125e9342b922c3448",
+  "summary": "Boys Basketball: Ridgewood Tournament (Varsity)",
+  "location": "Ridgewood High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-25T19:00"
+ },
+ {
+  "uid": "h20260921040103198a46e479bb8d448",
+  "summary": "Boys Basketball: Highland Park vs Saint Patrick (Varsity) (Time TBA)",
+  "location": "Ridgewood High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-28"
+ },
+ {
+  "uid": "h20260616023207993295f757de8c14c",
+  "summary": "Boys Basketball: Highland Park vs Vernon Hills (Varsity)",
+  "location": "Vernon Hills High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T18:30"
+ },
+ {
+  "uid": "h202609040411580418aa8b750e09841",
+  "summary": "Boys Basketball: New Trier vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-05T16:30"
+ },
+ {
+  "uid": "h20260904041157057f56b3b2dd6534d",
+  "summary": "Boys Basketball: Maine East vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T19:00"
+ },
+ {
+  "uid": "h202609040411576749a9d80cf271e4f",
+  "summary": "Boys Basketball: Maine West vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-17T19:00"
+ },
+ {
+  "uid": "h20260821015416122ea8446fd580f4c",
+  "summary": "Boys Basketball: Jack Tosh York Tourney (Varsity) (Time TBA)",
+  "location": "York High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-26"
+ },
+ {
+  "uid": "h202608210154161968e3ade0581f744",
+  "summary": "Boys Basketball: Jack Tosh York Tourney (Varsity) (Time TBA)",
+  "location": "York High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-28"
+ },
+ {
+  "uid": "h2026082101541626870a0b7fc8e2c4a",
+  "summary": "Boys Basketball: Jack Tosh York Tourney (Varsity) (Time TBA)",
+  "location": "York High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-29"
+ },
+ {
+  "uid": "h20260821015416365ae7d6d32bc7147",
+  "summary": "Boys Basketball: Jack Tosh York Tourney (Varsity) (Time TBA)",
+  "location": "York High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-30"
+ },
+ {
+  "uid": "h202608210154164767d7156434c8d48",
+  "summary": "Boys Basketball: Jack Tosh York Tourney (Varsity) (Time TBA)",
+  "location": "York High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-31"
+ },
+ {
+  "uid": "h20260921040116900c2e96392417d4b",
+  "summary": "Boys Basketball: Highland Park vs Niles North (Varsity)",
+  "location": "Niles North High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T18:30"
+ },
+ {
+  "uid": "h20260610125818268a46d31b9e07342",
+  "summary": "Boys Basketball: Deerfield vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-08T19:30"
+ },
+ {
+  "uid": "h202609040411569726291171c49014f",
+  "summary": "Boys Basketball: Elgin vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-11T19:00"
+ },
+ {
+  "uid": "h202606160744401555abebf17d68b42",
+  "summary": "Boys Basketball: Vernon Hills vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T19:00"
+ },
+ {
+  "uid": "h20260904041157942d4c0e733cb4348",
+  "summary": "Boys Basketball: Cary-Grove vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-16T15:30"
+ },
+ {
+  "uid": "h20261007043114301f6b82a800b3541",
+  "summary": "Boys Basketball: Highland Park vs Streamwood (Varsity)",
+  "location": "Streamwood High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-19T19:00"
+ },
+ {
+  "uid": "h202609210401173741209f1222ea543",
+  "summary": "Boys Basketball: Highland Park vs Maine East (Varsity)",
+  "location": "Maine East High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T18:30"
+ },
+ {
+  "uid": "h202609040411580855d8ff4027bba4d",
+  "summary": "Boys Basketball: Buffalo Grove vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-23T17:00"
+ },
+ {
+  "uid": "h2026092104010779144027a858ce949",
+  "summary": "Boys Basketball: Highland Park vs Lake Forest Academy (Varsity)",
+  "location": "Lake Forest Academy",
+  "status": "CONFIRMED",
+  "start": "2027-01-26T18:30"
+ },
+ {
+  "uid": "h202609210401162765f839ab9261d40",
+  "summary": "Boys Basketball: Highland Park vs Maine West (Varsity)",
+  "location": "Maine West High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-29T18:30"
+ },
+ {
+  "uid": "h20260904041157966bcbf6c8a1f4944",
+  "summary": "Boys Basketball: Rolling Meadows vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T17:00"
+ },
+ {
+  "uid": "h202609040411565141592b65335b745",
+  "summary": "Boys Basketball: Niles North vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T19:00"
+ },
+ {
+  "uid": "h2026100704292650196e7c690b4554c",
+  "summary": "Boys Basketball: Highland Park vs Wells Community Academy (Varsity)",
+  "location": "Kankakee (Sr.) High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-06T11:30"
+ },
+ {
+  "uid": "h20260904041156365650e4029d64a49",
+  "summary": "Boys Basketball: Marian Central Catholic vs Highland Park (Varsity)",
+  "location": "Highland Park High School Giant Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-08T19:00"
+ },
+ {
+  "uid": "h2026051111510093275c0b44712df48",
+  "summary": "Boys Basketball: Highland Park vs Deerfield (Varsity)",
+  "location": "Deerfield High School Warrior Gym",
+  "status": "CONFIRMED",
+  "start": "2027-02-12T19:00"
+ },
+ {
+  "uid": "h20260921040111210559c4c3cf94e47",
+  "summary": "Boys Basketball: Highland Park vs Dundee-Crown (Varsity)",
+  "location": "Dundee-Crown High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-13T13:00"
+ },
+ {
+  "uid": "h20260711113134075ffdb8b8ba2bf49",
+  "summary": "Boys Basketball: Highland Park vs Glenbrook North (Varsity)",
+  "location": "Glenbrook North High School Gym: Main - Room D165",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T19:00"
+ },
+ {
+  "uid": "h20260629075013576a01f12053ade43",
+  "summary": "Boys Basketball: Highland Park vs Carmel Catholic (Varsity)",
+  "location": "Carmel Catholic High School Patrick Salvi Arena",
+  "status": "CONFIRMED",
+  "start": "2027-02-19T19:00"
+ }
+]

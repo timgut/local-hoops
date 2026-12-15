@@ -1,0 +1,464 @@
+[
+ {
+  "uid": "h20260330042956599e7b392308db24d",
+  "summary": "Boys Basketball: Ed Molitor Thanksgiving Classic (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-23T18:00"
+ },
+ {
+  "uid": "h2026093003381660148ac1ab2e0134b",
+  "summary": "Boys Basketball: Hersey vs Maine South (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-23T19:30"
+ },
+ {
+  "uid": "h20261120041044498333d6772cce447",
+  "summary": "Boys Basketball: Prospect Sophomore Thanksgiving Invite (Sophomore)",
+  "location": "Prospect High School Gym 1",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T16:00"
+ },
+ {
+  "uid": "h2026033004295659568b35f28019941",
+  "summary": "Boys Basketball: Ed Molitor Thanksgiving Classic (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T16:30"
+ },
+ {
+  "uid": "h202609300400353805b2a80cfd16943",
+  "summary": "Boys Basketball: Maine South vs York (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T16:30"
+ },
+ {
+  "uid": "h20261028072839561434cec0ffa1d42",
+  "summary": "Boys Basketball: Maine South vs Prospect (Sophomore)",
+  "location": "Prospect High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-24T17:00"
+ },
+ {
+  "uid": "h202603250819340349fc5c18be3fa40",
+  "summary": "Boys Basketball: Freshman Thanksgiving Tournament  (Freshman A)",
+  "location": "Elk Grove High School Fieldhouse",
+  "status": "CONFIRMED",
+  "start": "2026-11-25T09:00"
+ },
+ {
+  "uid": "h20260330042956609a70eaba4782044",
+  "summary": "Boys Basketball: Ed Molitor Thanksgiving Classic (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-25T16:30"
+ },
+ {
+  "uid": "h202611200416496669de5456df84243",
+  "summary": "Boys Basketball: Prospect Sophomore Thanksgiving Invite (Sophomore)",
+  "location": "Prospect High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T08:00"
+ },
+ {
+  "uid": "h20260325081933973346864943d984b",
+  "summary": "Boys Basketball: Freshman Thanksgiving Tournament  (Freshman A)",
+  "location": "Elk Grove High School Fieldhouse",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T09:00"
+ },
+ {
+  "uid": "h2026102609221294277649b95a5e942",
+  "summary": "Boys Basketball: Stevenson vs Maine South (Sophomore)",
+  "location": "Prospect High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T09:00"
+ },
+ {
+  "uid": "h20261028073929420e4a6f4b76af54a",
+  "summary": "Boys Basketball: Stevenson vs Maine South (Sophomore)",
+  "location": "Prospect High School",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T09:00"
+ },
+ {
+  "uid": "h2026033004295660605579ad268c940",
+  "summary": "Boys Basketball: Ed Molitor Thanksgiving Classic (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T12:00"
+ },
+ {
+  "uid": "h202609300400305378e041220a4cc41",
+  "summary": "Boys Basketball: Lake Park vs Maine South (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-27T13:30"
+ },
+ {
+  "uid": "h20260330042956602f1bd5c148eda49",
+  "summary": "Boys Basketball: Ed Molitor Thanksgiving Classic (Varsity)",
+  "location": "Palatine High School Main Gym",
+  "status": "CONFIRMED",
+  "start": "2026-11-28T11:00"
+ },
+ {
+  "uid": "h20260514052633658bc1c495cbfcd47",
+  "summary": "Boys Basketball: Maine South vs Glenbrook South (Freshman A)",
+  "location": "Glenbrook South High School West Gym - Room 1523",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T16:30"
+ },
+ {
+  "uid": "h2026051401523059419766f41f15a4d",
+  "summary": "Boys Basketball: Maine South vs Glenbrook South (Sophomore)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T17:30"
+ },
+ {
+  "uid": "h20260514015106099299489d8851841",
+  "summary": "Boys Basketball: Maine South vs Glenbrook South (Freshman A)",
+  "location": "Glenbrook South High School West Gym - Room 1523",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T17:45"
+ },
+ {
+  "uid": "h2026051401503450752d98490f4e240",
+  "summary": "Boys Basketball: Maine South vs Glenbrook South (Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-04T19:00"
+ },
+ {
+  "uid": "h20261028012015295b2f2c4dabb1f4b",
+  "summary": "Boys Basketball: Maine South vs Glenbrook South (Junior Varsity)",
+  "location": "Glenbrook South High School Main Gym (Titan Dome) - Room 1500",
+  "status": "CONFIRMED",
+  "start": "2026-12-05T09:00"
+ },
+ {
+  "uid": "h20260417014443324d53e7ffe5eea47",
+  "summary": "Boys Basketball: New Trier vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T16:30"
+ },
+ {
+  "uid": "h2026041701455040726eef2199a5f4c",
+  "summary": "Boys Basketball: New Trier vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T16:30"
+ },
+ {
+  "uid": "h202604170144391323525d9b076f64f",
+  "summary": "Boys Basketball: New Trier vs Maine South (Sophomore)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T17:45"
+ },
+ {
+  "uid": "h20260417014408401a20a206db2e74b",
+  "summary": "Boys Basketball: New Trier vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-11T19:00"
+ },
+ {
+  "uid": "h202607130503213968268d815dadd4f",
+  "summary": "Boys Basketball: Rolling Meadows vs Maine South (Sophomore)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-12T15:30"
+ },
+ {
+  "uid": "h20260713050334233f73917f93ddf46",
+  "summary": "Boys Basketball: Rolling Meadows vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-12T15:30"
+ },
+ {
+  "uid": "h20260713050304182c770670ad12243",
+  "summary": "Boys Basketball: Rolling Meadows vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-12T17:00"
+ },
+ {
+  "uid": "h202607130503538611fe5b8b655b94a",
+  "summary": "Boys Basketball: Rolling Meadows vs Maine South (Freshman B)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2026-12-12T17:00"
+ },
+ {
+  "uid": "h202609110209140544c91e752eb3547",
+  "summary": "Boys Basketball: Loyola/ND Sophomore Tournament (Sophomore) (Time TBA)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-19"
+ },
+ {
+  "uid": "h20260911020914066792875cde47344",
+  "summary": "Boys Basketball: Loyola/ND Sophomore Tournament (Sophomore) (Time TBA)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-21"
+ },
+ {
+  "uid": "h202609110209140661122bc6acb6b46",
+  "summary": "Boys Basketball: Loyola/ND Sophomore Tournament (Sophomore) (Time TBA)",
+  "location": "Loyola Academy East Gym",
+  "status": "CONFIRMED",
+  "start": "2026-12-22"
+ },
+ {
+  "uid": "h20260929102002117ea1be9d5828e4d",
+  "summary": "Boys Basketball: Loyola/ND Sophomore Tournament (Sophomore) (Time TBA)",
+  "location": "Loyola Academy",
+  "status": "CONFIRMED",
+  "start": "2026-12-23"
+ },
+ {
+  "uid": "h20260522061408631ff90597ad5f742",
+  "summary": "Boys Basketball: Maine South vs Glenbrook North (Level 4)",
+  "location": "Glenbrook North High School Gym: Competition - Room D138",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T17:00"
+ },
+ {
+  "uid": "h202605220612479051e960a6b36564f",
+  "summary": "Boys Basketball: Maine South vs Glenbrook North (Level 2)",
+  "location": "Glenbrook North High School Gym: Main - Room D165",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T17:30"
+ },
+ {
+  "uid": "h20260522061358577639ae9cecd564c",
+  "summary": "Boys Basketball: Maine South vs Glenbrook North (Level 3)",
+  "location": "Glenbrook North High School Gym: Competition - Room D138",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T18:15"
+ },
+ {
+  "uid": "h20260522061231642ad966451fc9a40",
+  "summary": "Boys Basketball: Maine South vs Glenbrook North (Varsity)",
+  "location": "Glenbrook North High School Gym: Main - Room D165",
+  "status": "CONFIRMED",
+  "start": "2027-01-05T19:00"
+ },
+ {
+  "uid": "h2026040706535622462377927e1894c",
+  "summary": "Boys Basketball: Barrington vs Maine South (Level 4)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T13:30"
+ },
+ {
+  "uid": "h2026100612383833089a577d421ba4b",
+  "summary": "Boys Basketball: Barrington vs Maine South (Freshman B)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T13:30"
+ },
+ {
+  "uid": "h202604070653407597f5283a613b14b",
+  "summary": "Boys Basketball: Barrington vs Maine South (Level 3)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T15:00"
+ },
+ {
+  "uid": "h20260407065316838bbd690fde9004c",
+  "summary": "Boys Basketball: Barrington vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-09T16:30"
+ },
+ {
+  "uid": "h2026052605481065018889cbb53ce45",
+  "summary": "Boys Basketball: Glenbrook South vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T16:30"
+ },
+ {
+  "uid": "h20260526054826843dd98494e08064e",
+  "summary": "Boys Basketball: Glenbrook South vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T16:30"
+ },
+ {
+  "uid": "h20260526054759147212501dc3b024d",
+  "summary": "Boys Basketball: Glenbrook South vs Maine South (Sophomore)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T17:45"
+ },
+ {
+  "uid": "h202605260547489415fd297d8f76c47",
+  "summary": "Boys Basketball: Glenbrook South vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-15T19:00"
+ },
+ {
+  "uid": "h20260417021514582fff98fd5acfb48",
+  "summary": "Boys Basketball: Maine South vs New Trier (Level 3)",
+  "location": "New Trier Winnetka Campus Main Gym (E243)",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T17:00"
+ },
+ {
+  "uid": "h20260417021518331e0232d2e59364d",
+  "summary": "Boys Basketball: Maine South vs New Trier (Level 4)",
+  "location": "New Trier Winnetka Campus Trevian Gym (E241)",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T17:00"
+ },
+ {
+  "uid": "h20260417021504242dfd3ba5095134c",
+  "summary": "Boys Basketball: Maine South vs New Trier (Varsity)",
+  "location": "New Trier Winnetka Campus Main Gym (E243)",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T18:30"
+ },
+ {
+  "uid": "h20260417021559517310fb1dfd82243",
+  "summary": "Boys Basketball: Maine South vs New Trier (Level 4)",
+  "location": "New Trier Winnetka Campus Trevian Gym (E241)",
+  "status": "CONFIRMED",
+  "start": "2027-01-22T18:30"
+ },
+ {
+  "uid": "h202609110339150425dc5f19e41e147",
+  "summary": "Boys Basketball: Maine South vs Loyola Academy (Sophomore)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T09:30"
+ },
+ {
+  "uid": "h20260911033929185e4f8e3d91e284f",
+  "summary": "Boys Basketball: Maine South vs Loyola Academy (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T11:00"
+ },
+ {
+  "uid": "h20260911034038526c139b044cf0444",
+  "summary": "Boys Basketball: Maine South vs Loyola Academy (Freshman B)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-01-30T11:00"
+ },
+ {
+  "uid": "h20260728015525681cb5c9f7fbd074a",
+  "summary": "Boys Basketball: Glenbrook North vs Maine South (Freshman B)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T17:00"
+ },
+ {
+  "uid": "h202607280154591382bd8ec1977604e",
+  "summary": "Boys Basketball: Glenbrook North vs Maine South (Sophomore)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T17:30"
+ },
+ {
+  "uid": "h20260728015511255dad9da0a4a584e",
+  "summary": "Boys Basketball: Glenbrook North vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T18:15"
+ },
+ {
+  "uid": "h20260728015407321e96f6509e2af45",
+  "summary": "Boys Basketball: Glenbrook North vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-05T19:00"
+ },
+ {
+  "uid": "h20260417080208617ac33311e34f24b",
+  "summary": "Boys Basketball: TBD vs New Trier (Frosh A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-11T18:00"
+ },
+ {
+  "uid": "h202608280552423732f801f22bcad47",
+  "summary": "Boys Basketball: Palatine vs TBD (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-11T18:00"
+ },
+ {
+  "uid": "h2026042001431555281151d4edbed4a",
+  "summary": "Boys Basketball: TBD vs New Trier (Frosh A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-13T09:00"
+ },
+ {
+  "uid": "h202608280552424519614aca9ba2347",
+  "summary": "Boys Basketball: Palatine vs TBD (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-13T18:00"
+ },
+ {
+  "uid": "h20260616085825148099e745a6c4241",
+  "summary": "Boys Basketball: Vernon Hills vs Maine South (Freshman A)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T16:30"
+ },
+ {
+  "uid": "h20260616085835728658040ccb9ab43",
+  "summary": "Boys Basketball: Vernon Hills vs Maine South (Freshman B)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T16:30"
+ },
+ {
+  "uid": "h202606160858033589b3c64fa6e384d",
+  "summary": "Boys Basketball: Vernon Hills vs Maine South (Sophomore)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T17:45"
+ },
+ {
+  "uid": "h20260616085752709a745558e9a8749",
+  "summary": "Boys Basketball: Vernon Hills vs Maine South (Varsity)",
+  "location": "Maine South High School",
+  "status": "CONFIRMED",
+  "start": "2027-02-16T19:00"
+ },
+ {
+  "uid": "h2026032006034823177056ff328e046",
+  "summary": "CANCELLED - Boys Basketball: Maine South vs Prospect (Level 3)",
+  "location": "Prospect High School Field House",
+  "status": "CANCELLED",
+  "start": "2027-02-19T17:30"
+ },
+ {
+  "uid": "h202603200603547791081f95f6cc34f",
+  "summary": "CANCELLED - Boys Basketball: Maine South vs Prospect (Level 4)",
+  "location": "Prospect High School Gym 2",
+  "status": "CANCELLED",
+  "start": "2027-02-19T17:30"
+ },
+ {
+  "uid": "h20260320060312002512ce31bd86047",
+  "summary": "Boys Basketball: Maine South vs Prospect (Varsity)",
+  "location": "Prospect High School Field House",
+  "status": "CONFIRMED",
+  "start": "2027-02-19T19:00"
+ }
+]
