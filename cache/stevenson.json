@@ -320,5 +320,19 @@
   "location": "Mundelein High School",
   "status": "CONFIRMED",
   "start": "2027-02-17T19:00"
+ },
+ {
+  "uid": "h2026122801422557192f62c6dcbdb44",
+  "summary": "Boys Basketball: Stevenson vs Zion-Benton (Varsity)",
+  "location": "Zion-Benton High School",
+  "status": "CONFIRMED",
+  "start": "2027-12-10T19:00"
+ },
+ {
+  "uid": "h20261228012153491fc80005cd4fc42",
+  "summary": "Boys Basketball: Libertyville vs Stevenson (Varsity)",
+  "location": "Stevenson High School Sports Center Wood",
+  "status": "CONFIRMED",
+  "start": "2027-12-16T19:00"
  }
 ]
